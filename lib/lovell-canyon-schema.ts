@@ -18,10 +18,6 @@ import {
 } from "@/lib/lovell-canyon-geo";
 import { getLovellCanyonOpeningHoursSchema } from "@/lib/lovell-canyon-gbp-hours";
 import { lovellCanyonGbpBusiness } from "@/lib/lovell-canyon-gbp";
-import {
-  getOfficeGoogleMapsViewUrl,
-  LOVELL_CANYON_OFFICE_GEO,
-} from "@/lib/lovell-canyon-office";
 import type { LovellCanyonPhoto } from "@/lib/lovell-canyon-media";
 import { LOVELL_CANYON_NAV_LABELS } from "@/lib/lovell-canyon-footer";
 import { INDEXABLE_PATHS } from "@/lib/lovell-canyon-site-pages";
@@ -195,7 +191,6 @@ export function getLovellCanyonTrailheadPlaceSchema() {
 export function getLovellCanyonAgentSchema() {
   const siteUrl = getSiteUrl();
   const { latitude, longitude } = LOVELL_CANYON_GEO.center;
-  const { latitude: officeLat, longitude: officeLng } = LOVELL_CANYON_OFFICE_GEO;
 
   return {
     "@context": "https://schema.org",
@@ -228,14 +223,10 @@ export function getLovellCanyonAgentSchema() {
     },
     address: {
       "@type": "PostalAddress",
-      streetAddress: LOVELL_CANYON_OFFICE.street,
       addressLocality: LOVELL_CANYON_OFFICE.city,
       addressRegion: LOVELL_CANYON_OFFICE.region,
-      postalCode: LOVELL_CANYON_OFFICE.postalCode,
       addressCountry: LOVELL_CANYON_OFFICE.country,
     },
-    geo: getGeoCoordinatesSchema(officeLat, officeLng),
-    hasMap: getOfficeGoogleMapsViewUrl(),
     openingHoursSpecification: getLovellCanyonOpeningHoursSchema(),
     areaServed: [
       {

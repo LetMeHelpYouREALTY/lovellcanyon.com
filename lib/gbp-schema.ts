@@ -5,10 +5,8 @@ export const businessInfo = {
   // NAP - Must match GBP exactly
   name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
   address: {
-    streetAddress: "9406 W Lake Mead Blvd, Suite 100",
     addressLocality: "Las Vegas",
     addressRegion: "NV",
-    postalCode: "89134",
     addressCountry: "US",
   },
   phone: {
@@ -31,12 +29,6 @@ export const businessInfo = {
     friday: "09:00-18:00",
     saturday: "10:00-16:00",
     sunday: "By Appointment",
-  },
-
-  // Geo coordinates for distance ranking
-  geo: {
-    latitude: 36.1941,
-    longitude: -115.2678,
   },
 
   // Service areas - Start focused, expand with prominence
@@ -161,7 +153,7 @@ Dr. Jan's approach is simple: treat every client like family, know the market in
 
 55+ active adult community specialization covers Sun City Summerlin (Nevada's largest 55+ community), Sun City Anthem in Henderson, Del Webb Lake Las Vegas, and Solera at Anthem. Investment property expertise spans single-family rentals, multi-family opportunities, and short-term rental analysis across the Las Vegas metro area.
 
-Office located at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Available Monday through Friday 9am-6pm, Saturday 10am-4pm, and Sunday by appointment. Call (702) 842-9736 for a free consultation or visit heyberkshire.com to start your Las Vegas real estate journey today.`,
+Dr. Jan works with Berkshire Hathaway HomeServices Nevada Properties (License S.0197614.LLC). Available Monday through Friday 9am-6pm, Saturday 10am-4pm, and Sunday by appointment. Call (702) 842-9736 for a free consultation or visit heyberkshire.com to start your Las Vegas real estate journey today.`,
 };
 
 // FAQ Schema for GBP Q&A section
@@ -200,7 +192,7 @@ export const gbpFAQs = [
   },
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
-    answer: "Call or text (702) 842-9736 for immediate assistance, or email homes@heyberkshire.com. Office visits available at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Monday-Friday 9am-6pm, Saturday 10am-4pm, Sunday by appointment.",
+    answer: "Call or text (702) 842-9736 for immediate assistance, or email homes@heyberkshire.com. Monday-Friday 9am-6pm, Saturday 10am-4pm, Sunday by appointment.",
   },
   {
     question: "Does Dr. Jan help with investment properties in Las Vegas?",
@@ -223,11 +215,6 @@ export function generateLocalBusinessSchema() {
     address: {
       "@type": "PostalAddress",
       ...businessInfo.address,
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: businessInfo.geo.latitude,
-      longitude: businessInfo.geo.longitude,
     },
     openingHoursSpecification: [
       { "@type": "OpeningHoursSpecification", dayOfWeek: "Monday", opens: "09:00", closes: "18:00" },

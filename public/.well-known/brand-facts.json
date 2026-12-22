@@ -17,10 +17,8 @@
     "email": "DrDuffySells@lovellcanyon.com",
     "brokerage": "Berkshire Hathaway HomeServices Nevada Properties",
     "officeAddress": {
-      "street": "9406 W Lake Mead Blvd, Suite 100",
       "city": "Las Vegas",
       "state": "NV",
-      "postalCode": "89134",
       "country": "US"
     },
     "businessHours": "Mon–Fri 9am–6pm, Sat 10am–4pm, Sun by appointment"

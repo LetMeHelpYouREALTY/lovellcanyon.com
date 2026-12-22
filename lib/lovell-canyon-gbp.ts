@@ -1,6 +1,6 @@
 /**
  * Google Business Profile alignment for lovellcanyon.com land listing.
- * Office NAP (89134) = GBP physical address. Parcel area = Lovell Canyon NV 89124.
+ * Parcel area = Lovell Canyon NV 89124.
  */
 
 import { LOVELL_CANYON_AREA } from "@/lib/lovell-canyon-area";
@@ -18,20 +18,17 @@ import {
 } from "@/lib/lovell-canyon-contact";
 import { LOVELL_CANYON_GEO } from "@/lib/lovell-canyon-geo";
 import { getLovellCanyonOpeningHoursSchema } from "@/lib/lovell-canyon-gbp-hours";
-import { LOVELL_CANYON_OFFICE_GEO, getOfficeGoogleMapsViewUrl } from "@/lib/lovell-canyon-office";
 import { LOVELL_CANYON_LOCATION, LOVELL_CANYON_PARCELS } from "@/lib/lovell-canyon-parcels";
 import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL = getSiteUrl();
 
-/** Office NAP — must match GBP physical location exactly. */
+/** Business details for schema (no office street address on this site). */
 export const lovellCanyonGbpBusiness = {
   name: LOVELL_CANYON_GBP_NAME,
   address: {
-    streetAddress: LOVELL_CANYON_OFFICE.street,
     addressLocality: LOVELL_CANYON_OFFICE.city,
     addressRegion: LOVELL_CANYON_OFFICE.region,
-    postalCode: LOVELL_CANYON_OFFICE.postalCode,
     addressCountry: LOVELL_CANYON_OFFICE.country,
   },
   phone: {
@@ -41,8 +38,6 @@ export const lovellCanyonGbpBusiness = {
   email: LOVELL_CANYON_EMAIL,
   url: SITE_URL,
   license: LOVELL_CANYON_BRAND.license,
-  /** Office coordinates (Summerlin/Lake Mead office). */
-  officeGeo: LOVELL_CANYON_OFFICE_GEO,
   /** Parcel area center — service geography, not office address. */
   parcelGeo: {
     latitude: LOVELL_CANYON_GEO.center.latitude,
@@ -96,11 +91,11 @@ export const lovellCanyonGbpBusiness = {
  * @see docs/seo/gbp-business-description.md
  */
 export const lovellCanyonGbpBusinessDescription =
-  "Dr Jan Duffy, Land Specialist with Berkshire Hathaway HomeServices Nevada Properties, helps buyers with raw land in Lovell Canyon, Clark County, Nevada 89124. Two fee simple vacant parcels are listed in the Spring Mountains west of Las Vegas, reached from Highway 160 and Lovell Canyon Road. Services include land buyer representation, parcel consultations, due diligence, title and legal description review, Clark County assessor research, access guidance, site visits, and closing support for off-grid raw land. Office at 9406 W Lake Mead Boulevard, Suite 100, Las Vegas, Nevada 89134.";
+  "Dr Jan Duffy, Land Specialist with Berkshire Hathaway HomeServices Nevada Properties, helps buyers with raw land in Lovell Canyon, Clark County, Nevada 89124. Two fee simple vacant parcels are listed in the Spring Mountains west of Las Vegas, reached from Highway 160 and Lovell Canyon Road. Services include land buyer representation, parcel consultations, due diligence, title and legal description review, Clark County assessor research, access guidance, site visits, and closing support for off-grid raw land.";
 
 /** Shorter fallback if GBP still rejects the full description (387 chars). */
 export const lovellCanyonGbpBusinessDescriptionShort =
-  "Land Specialist with Berkshire Hathaway HomeServices Nevada Properties. Raw land in Lovell Canyon, Clark County, Nevada 89124. Two fee simple vacant parcels west of Las Vegas in the Spring Mountains. Buyer representation, consultations, due diligence, site visits, and closing guidance. Office at 9406 W Lake Mead Boulevard, Suite 100, Las Vegas, Nevada 89134.";
+  "Land Specialist with Berkshire Hathaway HomeServices Nevada Properties. Raw land in Lovell Canyon, Clark County, Nevada 89124. Two fee simple vacant parcels west of Las Vegas in the Spring Mountains. Buyer representation, consultations, due diligence, site visits, and closing guidance.";
 
 /** @deprecated Use lovellCanyonGbpBusinessDescription — kept for existing imports */
 export const lovellCanyonGbpShortDescription = lovellCanyonGbpBusinessDescription;
@@ -110,7 +105,7 @@ export const lovellCanyonGbpDescription = {
 
   whatWeDo: `This listing site covers raw land only — legal descriptions from title report Schedule A, property tax status from Schedule B, NV-160 and Lovell Canyon Road access, and inquiries for site visits. Dr. Jan Duffy provides land-buyer guidance on due diligence, Clark County assessor records, and closing requirements. Acreage, price, and utilities are confirmed on request — not published until verified.`,
 
-  whereWeServe: `Parcels are in Lovell Canyon, an unincorporated area of Clark County NV 89124 in the Spring Mountains, roughly 40–45 minutes west of Las Vegas via NV-160 past Mountain Springs — not the Pahrump valley (Nye County). ${LOVELL_CANYON_AREA.highwayNote}. Brokerage office: ${LOVELL_CANYON_OFFICE.street}, ${LOVELL_CANYON_OFFICE.city}, ${LOVELL_CANYON_OFFICE.region} ${LOVELL_CANYON_OFFICE.postalCode}. Listing website: ${SITE_URL}.`,
+  whereWeServe: `Parcels are in Lovell Canyon, an unincorporated area of Clark County NV 89124 in the Spring Mountains, roughly 40–45 minutes west of Las Vegas via NV-160 past Mountain Springs — not the Pahrump valley (Nye County). ${LOVELL_CANYON_AREA.highwayNote}. Brokerage: Berkshire Hathaway HomeServices Nevada Properties, License S.0197614.LLC. Listing website: ${SITE_URL}.`,
 };
 
 export const lovellCanyonGbpFaqs = [
@@ -157,12 +152,6 @@ export function generateLovellCanyonLocalBusinessSchema() {
       "@type": "PostalAddress",
       ...biz.address,
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: biz.officeGeo.latitude,
-      longitude: biz.officeGeo.longitude,
-    },
-    hasMap: getOfficeGoogleMapsViewUrl(),
     openingHoursSpecification: getLovellCanyonOpeningHoursSchema(),
     areaServed: [
       {

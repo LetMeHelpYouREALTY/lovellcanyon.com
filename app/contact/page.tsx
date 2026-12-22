@@ -12,7 +12,6 @@ import { getLovellCanyonPageMetadataWithHero } from "@/lib/lovell-canyon-seo";
 import {
   LOVELL_CANYON_EMAIL,
   LOVELL_CANYON_EMAIL_HREF,
-  LOVELL_CANYON_OFFICE,
   LOVELL_CANYON_PHONE_DISPLAY,
   LOVELL_CANYON_PHONE_SMS,
   LOVELL_CANYON_PHONE_TEL,
@@ -85,22 +84,16 @@ export default function ContactPage() {
             <div className="flex items-start bg-slate-50 rounded-lg p-6">
               <MapPin className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
               <div>
-                <h2 className="font-bold text-slate-900 mb-2">Brokerage office</h2>
+                <h2 className="font-bold text-slate-900 mb-2">Brokerage</h2>
                 <address className="not-italic text-slate-700 leading-relaxed">
                   {LOVELL_CANYON_BRAND.agentName}, {LOVELL_CANYON_BRAND.agentTitleLong}
                   <br />
                   License {LOVELL_CANYON_BRAND.license}
                   <br />
                   {LOVELL_CANYON_BROKERAGE}
-                  <br />
-                  {LOVELL_CANYON_OFFICE.street}
-                  <br />
-                  {LOVELL_CANYON_OFFICE.city}, {LOVELL_CANYON_OFFICE.region}{" "}
-                  {LOVELL_CANYON_OFFICE.postalCode}
                 </address>
                 <p className="text-sm text-slate-500 mt-3">
-                  Parcels are in Lovell Canyon, Clark County NV 89124 — not at the office address
-                  above.
+                  Parcels are in Lovell Canyon, Clark County NV 89124.
                 </p>
               </div>
             </div>

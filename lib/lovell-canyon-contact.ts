@@ -51,9 +51,7 @@ export const AGENT_LISTINGS_SECTION_DESC =
   "Search land, homes, and other listings Dr. Jan Duffy represents through Berkshire Hathaway HomeServices Nevada Properties.";
 
 export const LOVELL_CANYON_OFFICE = {
-  street: "9406 W Lake Mead Blvd, Suite 100",
   city: "Las Vegas",
   region: "NV",
-  postalCode: "89134",
   country: "US",
 } as const;

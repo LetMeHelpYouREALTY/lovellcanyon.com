@@ -69,12 +69,9 @@ export default function GoogleBusinessPage() {
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-blue-400 mt-1 flex-shrink-0" />
                       <div>
-                        <p className="font-medium text-sm text-blue-200">Office (GBP address)</p>
-                        <p className="font-medium">{biz.address.streetAddress}</p>
-                        <p>
-                          {biz.address.addressLocality}, {biz.address.addressRegion}{" "}
-                          {biz.address.postalCode}
-                        </p>
+                        <p className="font-medium text-sm text-blue-200">Brokerage</p>
+                        <p className="font-medium">{LOVELL_CANYON_BROKERAGE}</p>
+                        <p>License {biz.license}</p>
                       </div>
                     </div>
                     <div className="flex items-start gap-3">
@@ -86,7 +83,7 @@ export default function GoogleBusinessPage() {
                           {LOVELL_CANYON_LOCATION.postalCode}
                         </p>
                         <p className="text-slate-400 text-sm mt-1">
-                          Not at office address — Spring Mountains west of Las Vegas
+                          Spring Mountains west of Las Vegas
                         </p>
                       </div>
                     </div>

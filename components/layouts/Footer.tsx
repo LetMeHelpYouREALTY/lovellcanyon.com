@@ -3,7 +3,6 @@ import { Phone, Mail, MapPin, ExternalLink, Facebook, Instagram, Linkedin, Clock
 import {
   LOVELL_CANYON_EMAIL,
   LOVELL_CANYON_EMAIL_HREF,
-  LOVELL_CANYON_OFFICE,
   LOVELL_CANYON_PHONE_DISPLAY,
   LOVELL_CANYON_PHONE_TEL,
   LOVELL_CANYON_SOCIAL,
@@ -122,12 +121,11 @@ export default function Footer() {
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 mr-3 text-blue-400 flex-shrink-0 mt-0.5" />
                 <span className="text-slate-300 text-sm">
-                  {LOVELL_CANYON_OFFICE.street}
+                  Berkshire Hathaway HomeServices Nevada Properties
                   <br />
-                  {LOVELL_CANYON_OFFICE.city}, {LOVELL_CANYON_OFFICE.region}{" "}
-                  {LOVELL_CANYON_OFFICE.postalCode}
+                  License S.0197614.LLC
                   <span className="block text-slate-400 text-xs mt-1">
-                    Parcels are in Lovell Canyon NV 89124 — not at this office address.
+                    Parcels are in Lovell Canyon NV 89124.
                   </span>
                 </span>
               </li>
