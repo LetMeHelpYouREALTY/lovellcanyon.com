@@ -67,7 +67,7 @@ const faqSchema = {
       name: "What builder incentives are currently available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, builders are offering 4-6% toward closing costs, rate buydowns (some as low as 4.99%), free upgrades ($15K-$50K value), and appliance packages. Incentives change monthly. Dr. Jan tracks current offers across all builders.",
+        text: "No one publishes builder incentives in a single list, and they shift every month. Get the sales office's current incentive in writing, then ask Dr. Jan to compare it with resale homes close by.",
       },
     },
     {
@@ -584,9 +584,7 @@ export default function NewConstructionPage() {
                   What builder incentives are currently available?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, builders are offering 4-6% toward closing costs, rate buydowns
-                  (some as low as 4.99%), free upgrades ($15K-$50K value), and appliance packages.
-                  Incentives change monthly. Dr. Jan tracks current offers across all builders.
+                  No one publishes builder incentives in a single list, and they shift every month. Get the sales office's current incentive in writing, then ask Dr. Jan to compare it with resale homes close by.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

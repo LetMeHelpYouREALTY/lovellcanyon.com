@@ -8,7 +8,7 @@ import BelowHeroEngagement from "@/components/sections/BelowHeroEngagement";
 export const metadata: Metadata = {
   title: "Berkshire Hathaway HomeServices Inspirada | Henderson Resort Living",
   description:
-    "Find Inspirada homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's resort-style community. Median price $525K. Call (702) 842-9736.",
+    "Find Inspirada homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's resort-style community. Median sale $478,250, November 2026. Call (702) 842-9736.",
   keywords: [
     "Berkshire Hathaway HomeServices Inspirada",
     "Inspirada homes for sale",
@@ -27,7 +27,7 @@ const faqSchema = {
       name: "What is the current median home price in Inspirada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Inspirada's median home price is $525,000, up 5.0% year-over-year. New construction ranges from $450,000 to $750,000, while resales offer additional options with established landscaping.",
+        text: "The most recent month is November 2026. ZIP 89044, which includes Inspirada saw 28 closings at a $478,250 median, while 248 homes were listed (Rechat market data). Southern Nevada's single-family median that month was $476,000, according to Las Vegas REALTORS®.",
       },
     },
     {
@@ -96,26 +96,27 @@ export default function InspiradaPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Inspirada Real Estate Market | January 2026
+              Inspirada (ZIP 89044) Sales | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$525,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$478,250</div>
+                <div className="text-slate-300 text-sm">Median sale price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">23 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">28</div>
+                <div className="text-slate-300 text-sm">Closings in November</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">98</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold  mb-1">248</div>
+                <div className="text-slate-300 text-sm">Listed homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+5.0%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">$476,000</div>
+                <div className="text-slate-300 text-sm">Southern Nevada median (LVR)</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">ZIP 89044, which includes Inspirada · Source: Rechat, November 2026 closed sales</p>
           </section>
 
           {/* Main Content */}
@@ -282,12 +283,7 @@ export default function InspiradaPage() {
               </div>
 
               <p className="mt-8">
-                The current Inspirada market shows <strong>98 active listings</strong> with homes
-                averaging <strong>23 days on market</strong>—reflecting strong demand for this
-                sought-after community. The median price of <strong>$525,000</strong> represents
-                solid 5.0% year-over-year appreciation. New construction from builders like Toll
-                Brothers, Lennar, and Beazer ranges from $450,000 to $750,000, while resales with
-                established yards and upgraded features offer compelling alternatives.
+                November 2026 closings in ZIP 89044, which includes Inspirada: 28, at a $478,250 median. 248 homes were listed at month's end (Rechat market data). ZIP 89044 also includes other south Henderson communities, so ask for Inspirada resales by village. Las Vegas REALTORS® reported cash buyers in 26.7% of Southern Nevada home sales that month.
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for your Inspirada purchase
@@ -310,9 +306,7 @@ export default function InspiradaPage() {
                   What is the current median home price in Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Inspirada's median home price is $525,000, up 5.0% year-over-year.
-                  New construction ranges from $450,000 to $750,000, while resales offer additional
-                  options with established landscaping.
+                  The most recent month is November 2026. ZIP 89044, which includes Inspirada saw 28 closings at a $478,250 median, while 248 homes were listed (Rechat market data). Southern Nevada's single-family median that month was $476,000, according to Las Vegas REALTORS®.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -367,7 +361,7 @@ export default function InspiradaPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 30, 2026</div>
       </main>
       <Footer />
     </>
