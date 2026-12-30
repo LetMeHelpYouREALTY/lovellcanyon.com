@@ -144,8 +144,7 @@ export default function SouthernHighlandsPage() {
                 and sellers in Southern Highlands for over two decades. Dr. Jan Duffy understands the
                 community's various sections—from the guard-gated luxury estates surrounding the golf
                 course to the neighborhoods in the community's newer phases. Whether
-                you're seeking a golf course lot with Strip views or a spacious family home with top-rated
-                schools, BHHS has the local expertise to guide your search.
+                you're seeking a golf course lot with Strip views or a 4+ bedroom floor plan near a park, BHHS has the local expertise to guide your search.
               </p>
 
               {/* Community Highlights */}
@@ -300,21 +299,6 @@ export default function SouthernHighlandsPage() {
                 reputation for excellence, ensures Southern Highlands buyers and sellers receive
                 exceptional service.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Southern Highlands delivers luxury living at prices that often surprise buyers—especially
-                those relocating from California. You get championship golf, guard-gated security, mountain
-                views, and nearby public schools, all just 15 minutes from the Strip. As a Berkshire Hathaway
-                HomeServices agent, I help clients see beyond the golf course to the community's full potential."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
             </div>
           </section>
 

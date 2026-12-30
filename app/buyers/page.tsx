@@ -84,7 +84,7 @@ const buyingSteps = [
 const neighborhoods = [
   { name: "Summerlin", price: "$625K", description: "Master-planned community with Red Rock views" },
   { name: "Henderson", price: "$485K", description: "Master-planned communities and parks" },
-  { name: "Green Valley", price: "$520K", description: "Established with mature landscaping" },
+  { name: "Green Valley", price: "$520K", description: "Mature landscaping, homes built from 1988" },
   { name: "The Ridges", price: "$2.5M", description: "Ultra-luxury guard-gated estates" },
   { name: "North Las Vegas", price: "$385K", description: "Affordable new construction" },
   { name: "Southern Highlands", price: "$750K", description: "Golf course community" },
@@ -209,7 +209,7 @@ export default function BuyersPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Las Vegas offers diverse neighborhoods for every lifestyle and budget. Whether you're 
-              seeking luxury estates in guard-gated communities, family homes near nearby public schools, 
+              seeking luxury estates in guard-gated communities, 3-4 bedroom homes near parks, 
               or affordable new construction, Dr. Jan helps you find the perfect neighborhood. Here's 
               a quick guide to median prices and what each area offers.
             </p>
@@ -422,8 +422,8 @@ export default function BuyersPage() {
                   a: "The Las Vegas market is moderately competitive with 2.1 months of inventory—a slight seller's market. Well-priced homes in desirable areas like Summerlin and Henderson often receive multiple offers within the first week. Having a pre-approval and experienced agent gives you a significant advantage.",
                 },
                 {
-                  q: "What are the best neighborhoods for families in Las Vegas?",
-                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
+                  q: "Which Las Vegas neighborhoods have the most parks and larger floor plans?",
+                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills offer larger floor plans, parks, trails, and community amenities. Name the schools you want and check zoning with CCSD. Dr. Jan can match you with the right neighborhood based on your priorities—floor plan, commute, budget, and lifestyle.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">

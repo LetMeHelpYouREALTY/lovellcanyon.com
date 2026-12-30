@@ -75,9 +75,9 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
 
   lifestyle: [
     { question: "Why are people moving from California to Las Vegas?",
-      answer: "Three big reasons: no state income tax (saves a California family $15K–$50K+/year), home prices 30–50% lower than comparable California markets, and no capital gains tax on home sales. Las Vegas also has 300+ days of sunshine and a 20-minute commute vs. California's 60–90 minutes." },
+      answer: "Three big reasons: no state income tax (saves a California household $15K–$50K+/year), home prices 30–50% lower than comparable California markets, and no capital gains tax on home sales. Las Vegas also has 300+ days of sunshine and a 20-minute commute vs. California's 60–90 minutes." },
     { question: "What Las Vegas neighborhoods are most popular with California relocators?",
-      answer: "Summerlin is the #1 choice — master-planned, safe, green, and reminiscent of suburban California. Henderson's Green Valley and MacDonald Ranch are strong seconds. Both offer top-tier amenities, newer construction, and easy airport access for those still traveling back to California for work." },
+      answer: "Summerlin is the #1 choice — master-planned, green, and reminiscent of suburban California. Henderson's Green Valley and MacDonald Ranch are strong seconds. Both offer top-tier amenities, newer construction, and easy airport access for those still traveling back to California for work." },
     { question: "How does the buying process work if I'm relocating from out of state?",
       answer: "Dr. Jan specializes in relocation buyers. She conducts live video tours, sends detailed neighborhood comparisons, and can represent you through the entire process remotely if needed. Most relocation clients close without ever physically visiting until moving day." },
     { question: "Is Las Vegas a good place to raise a family?",
