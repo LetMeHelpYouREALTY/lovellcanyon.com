@@ -8,7 +8,7 @@ import BelowHeroEngagement from "@/components/sections/BelowHeroEngagement";
 export const metadata: Metadata = {
   title: "Berkshire Hathaway HomeServices Henderson | Nevada Real Estate",
   description:
-    "Find Henderson homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's master-planned communities. Median price $485K. Call (702) 842-9736.",
+    "Find Henderson homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's master-planned communities. Median sale $472,375, November 2026. Call (702) 842-9736.",
   keywords: [
     "Berkshire Hathaway HomeServices Henderson",
     "Henderson homes for sale",
@@ -39,7 +39,7 @@ const faqSchema = {
       name: "What is the current median home price in Henderson?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Henderson's median home price is $485,000, up 5.1% from last year. Prices range from $350,000 for condos to over $2 million in luxury communities like MacDonald Highlands.",
+        text: "The most recent month is November 2026. The City of Henderson saw 238 closings at a $472,375 median, down 6.5% from November 2025, while 2,088 homes were listed (Rechat market data). Southern Nevada's single-family median that month was $476,000, according to Las Vegas REALTORS®.",
       },
     },
     {
@@ -112,26 +112,27 @@ export default function HendersonPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Henderson Real Estate Market | January 2026
+              Henderson Sales | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$485,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$472,375</div>
+                <div className="text-slate-300 text-sm">Median sale price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">24 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">238</div>
+                <div className="text-slate-300 text-sm">Closings in November</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">1,280</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold  mb-1">2,088</div>
+                <div className="text-slate-300 text-sm">Listed homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+5.1%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-amber-300 mb-1">-6.5%</div>
+                <div className="text-slate-300 text-sm">Change from Nov 2025</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">The City of Henderson · Source: Rechat, November 2026 closed sales</p>
           </section>
 
           {/* Main Content */}
@@ -292,11 +293,7 @@ export default function HendersonPage() {
               </div>
 
               <p className="mt-8">
-                With <strong>1,280 active listings</strong> and homes averaging just <strong>24 days on market</strong>,
-                Henderson's real estate market moves quickly. The median price of <strong>$485,000</strong> offers
-                excellent value compared to similar communities in California, Arizona, or Colorado. First-time
-                buyers find attainable options starting in the $350,000s, while luxury buyers can explore
-                properties exceeding $2 million in guard-gated communities.
+                November 2026 closings in the City of Henderson: 238, at a $472,375 median, down 6.5% from November 2025. 2,088 homes were listed at month's end (Rechat market data). Las Vegas REALTORS® reported cash buyers in 26.7% of Southern Nevada home sales that month.
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for your Henderson home search means
@@ -320,9 +317,7 @@ export default function HendersonPage() {
                   What is the current median home price in Henderson?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Henderson's median home price is $485,000, up 5.1% from last year.
-                  Prices range from $350,000 for condos to over $2 million in luxury communities like
-                  MacDonald Highlands.
+                  The most recent month is November 2026. The City of Henderson saw 238 closings at a $472,375 median, down 6.5% from November 2025, while 2,088 homes were listed (Rechat market data). Southern Nevada's single-family median that month was $476,000, according to Las Vegas REALTORS®.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -377,7 +372,7 @@ export default function HendersonPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 30, 2026</div>
       </main>
       <Footer />
     </>

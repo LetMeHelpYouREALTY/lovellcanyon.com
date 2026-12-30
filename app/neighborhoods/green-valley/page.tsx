@@ -8,7 +8,7 @@ import BelowHeroEngagement from "@/components/sections/BelowHeroEngagement";
 export const metadata: Metadata = {
   title: "Berkshire Hathaway HomeServices Green Valley | Henderson Real Estate",
   description:
-    "Find Green Valley homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in one of Henderson's older communities. Median price $520K. Call (702) 842-9736.",
+    "Find Green Valley homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in one of Henderson's older communities. Median sale $400,000, November 2026. Call (702) 842-9736.",
   keywords: [
     "Berkshire Hathaway HomeServices Green Valley",
     "Green Valley homes for sale",
@@ -27,7 +27,7 @@ const faqSchema = {
       name: "What is the current median home price in Green Valley?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Green Valley's median home price is $520,000, with 4.8% appreciation year-over-year. Prices range from $400,000 for smaller homes to over $1.2 million for luxury properties.",
+        text: "The most recent month is November 2026. ZIP 89014, which covers much of Green Valley saw 27 closings at a $400,000 median, while 137 homes were listed (Rechat market data). Southern Nevada's single-family median that month was $476,000, according to Las Vegas REALTORS®.",
       },
     },
     {
@@ -96,26 +96,27 @@ export default function GreenValleyPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Green Valley Real Estate Market | January 2026
+              Green Valley (ZIP 89014) Sales | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$520,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$400,000</div>
+                <div className="text-slate-300 text-sm">Median sale price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">26 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">27</div>
+                <div className="text-slate-300 text-sm">Closings in November</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">187</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold  mb-1">137</div>
+                <div className="text-slate-300 text-sm">Listed homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+4.8%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">$476,000</div>
+                <div className="text-slate-300 text-sm">Southern Nevada median (LVR)</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">ZIP 89014, which covers much of Green Valley · Source: Rechat, November 2026 closed sales</p>
           </section>
 
           {/* Main Content */}
@@ -259,10 +260,7 @@ export default function GreenValleyPage() {
               </div>
 
               <p className="mt-8">
-                The current Green Valley market shows <strong>187 active listings</strong> with homes
-                averaging <strong>26 days on market</strong>. The median price of <strong>$520,000</strong>
-                reflects homes built from 1988 onward with mature landscaping. Properties range from well-maintained townhomes in the $400,000s to
-                custom homes exceeding $1.2 million in Green Valley's more luxury enclaves.
+                November 2026 closings in ZIP 89014, which covers much of Green Valley: 27, at a $400,000 median. 137 homes were listed at month's end (Rechat market data). Green Valley spans more than one ZIP code, so ZIP 89014 is a guide, not the whole neighborhood. Las Vegas REALTORS® reported cash buyers in 26.7% of Southern Nevada home sales that month.
               </p>
               <p>
                 Working with a <strong>Berkshire Hathaway HomeServices</strong> agent in Green Valley
@@ -286,9 +284,7 @@ export default function GreenValleyPage() {
                   What is the current median home price in Green Valley?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Green Valley's median home price is $520,000, with 4.8% appreciation
-                  year-over-year. Prices range from $400,000 for smaller homes to over $1.2 million for
-                  luxury properties.
+                  The most recent month is November 2026. ZIP 89014, which covers much of Green Valley saw 27 closings at a $400,000 median, while 137 homes were listed (Rechat market data). Southern Nevada's single-family median that month was $476,000, according to Las Vegas REALTORS®.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -340,7 +336,7 @@ export default function GreenValleyPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 30, 2026</div>
       </main>
       <Footer />
     </>
